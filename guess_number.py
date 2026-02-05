@@ -18,12 +18,12 @@ def main():
             print("Ваше число меньше того, что загадано.")
         
         # Если число больше загаданного...
-        if guess_guess > number:
+        elif guess_guess > number:
             # ...выводим сообщение.
             print("Ваше число больше того, что загадано.")
         
         # Если число угадано...
-        if guess_guess == number:
+        elif guess_guess == number:
             # ...прерываем выполнение программы и...
             break
 
